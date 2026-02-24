@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gatitos Animados</title>
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #a0e7e5, #b4f8c8);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+
+.container {
+    background-color: #ffffffcc;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    width: 90%;
+    max-width: 900px;
+    position: relative;
+    overflow: hidden;
+}
+
+h1 {
+    text-align: center;
+    color: #34495e;
+    margin-bottom: 20px;
+}
+
+p {
+    text-align: center;
+    color: #555;
+    font-size: 1.1em;
+}
+
+.cat {
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    bottom: 0;
+    left: -100px;
+    animation: run 10s linear infinite;
+}
+
+.cat img {
+    width: 100%;
+    height: auto;
+}
+
+@keyframes run {
+    0% { left: -100px; bottom: 0; transform: rotate(0deg); }
+    25% { bottom: 20px; transform: rotate(-10deg); }
+    50% { left: 100%; bottom: 0; transform: rotate(0deg); }
+    75% { bottom: 15px; transform: rotate(10deg); }
+    100% { left: -100px; bottom: 0; transform: rotate(0deg); }
+}
+</style>
+</head>
+<body>
+<div class="container">
+    <h1>Bienvenido al Mundo Gatuno 🐱</h1>
+    <p>Mira cómo los gatitos corren y saltan de fondo mientras disfrutas de este entorno bonito y amigable.</p>
+
+    <!-- Gatitos animados con imágenes de GitHub -->
+    <div class="cat" style="animation-delay: 0s;">
+        <img src="https://raw.githubusercontent.com/iamshaunjp/css-animations-playground/main/cat.png" alt="Gatito 1">
+    </div>
+    <div class="cat" style="animation-delay: 2s; width:60px; height:60px;">
+        <img src="https://raw.githubusercontent.com/iamshaunjp/css-animations-playground/main/cat.png" alt="Gatito 2">
+    </div>
+    <div class="cat" style="animation-delay: 4s; width:50px; height:50px;">
+        <img src="https://raw.githubusercontent.com/iamshaunjp/css-animations-playground/main/cat.png" alt="Gatito 3">
+    </div>
+</div>
+</body>
+</html>
